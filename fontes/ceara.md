@@ -486,6 +486,20 @@ Exemplo inventado: Bento Curió casou em Quixeramobim em 1868. O termo diz que e
 
 *Engana* porque a transcrição troca nome de gente e de lugar: confira os dois na imagem. No livro de 1818 a 1831, as imagens 182 a 193, mais ou menos de junho de 1830 a janeiro de 1831, têm a tinta vazada e não dão leitura. A partir de meados dos anos 1830, o sobrenome do vigário enche a busca: veja se o nome achado é do noivo ou só a assinatura. A busca com duas palavras às vezes dá erro, que não vale como zero. Testado em 31/12/2026, com conta grátis, em casa: a transcrição de umas 200 imagens, de 1827 a 1838, foi lida, e um sobrenome comum trouxe 1.474 resultados, dos nove livros.
 
+## Quixeramobim: óbitos da igreja de 1755 a 1900, com busca por palavra
+Os óbitos da paróquia de Santo Antônio de Quixeramobim, com as capelas de Boa Viagem e Quixadá, estão no filme 004683137 do FamilySearch. A imagem é aberta e tem texto lido pela máquina. Servem para achar a morte de quem viveu no sertão central. O assento costuma trazer a idade, o cônjuge, os pais quando é criança e, às vezes, a terra natal.
+
+Livros com texto: 1755 a 1811, 1812 a 1838, 1838 a 1858, 1859 a 1869, 1869 a 1878 e 1878 a 1900. O mesmo filme tem óbitos de 1935 a 1952 e casamentos de 1895 a 1902 e de 1935 a 1956. É o item "Óbitos vol. 1-7 e 12-13" do [catálogo](https://www.familysearch.org/search/catalog/koha:1198170).
+
+1. Entre na conta grátis e abra a [busca presa no filme](https://www.familysearch.org/pt/search/full-text/results?q.groupName=4683137&q.text=Lima&count=100).
+2. No endereço, troque `Lima` pelo sobrenome, ou por um nome completo entre aspas (`%22Bento%20Curi%C3%B3%22`).
+3. Olhe o título de cada resultado. Só os que dizem "Registros de Óbitos Paroquiais" são óbitos. Os outros são casamentos do século XX.
+4. Abra o resultado e acrescente `?view=fullText` ao endereço. Procure o nome no texto e confira na imagem.
+
+Exemplo inventado: Bento Curió morreu na capela da Boa Viagem em 1850. A busca "Curió" traz o livro de 1838 a 1858, e o assento diz "viúvo, de setenta anos, natural de Aracati". O batismo dele se procura em Aracati.
+
+*Engana* porque a máquina troca nomes. Numa das páginas, a assinatura do vigário saiu com o sobrenome de outra pessoa, e parecia um morto com o nome procurado. Nome muito comum, com "da Conceição" ou "de Jesus", às vezes volta com a mensagem "inclua o sobrenome" e nenhum resultado. Isso não vale como zero: leia os anos página por página. Testado em 02/01/2027, com conta grátis, em casa: um nome completo entre aspas trouxe 13 resultados, quatro deles óbitos de 1812 a 1858, lidos no texto e legíveis.
+
 ## Quixadá: casamentos de 1910 a 1914 e batismos de 1888 a 1892, quando a busca por nome falha
 
 Os livros da paróquia de Quixadá estão abertos no FamilySearch, com texto lido pela máquina. A busca por nome perde gente que está lá, porque a máquina troca letras. Lendo a transcrição folha por folha, o casamento aparece. Os livros cobrem também as capelas, como Serra Azul, Califórnia e Custódio.
